@@ -6,7 +6,7 @@ Si vuole realizzare un sistema di visualizzazione/analisi delle risposte date a 
 
 INDICE:
 
-* [[CASI D'USO]]
+* [Casi D'Uso](https://github.com/AndreaLanzi/Statistiche_Questionari/blob/master/Casi%20d'uso%20interfaccia.doc)
 * [[TEMPISTICA]]
 * [[RISORSE]]
 * [[ATTIVITA']]
